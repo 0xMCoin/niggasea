@@ -1,0 +1,271 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  font-family: var(--font-sora);
+}
+
+:root {
+  /* Watermelon Color Palette */
+  --primary-1: #fef5f7;
+  --primary-2: #fde8ec;
+  --primary-3: #fad3d9;
+  --primary-4: #f7b9c4;
+  --primary-5: #f498a6;
+  --primary-6: #f27888;
+  --primary-7: #ee5a6f;
+  --primary-8: #e63553;
+  --primary-9: #ff4d6d;
+  --primary-10: #ff3d64;
+  --primary-11: #d01e40;
+  --primary-12: #8c0f2a;
+
+  /* Watermelon Rind Color Palette */
+  --neutral-1: #f4faf5;
+  --neutral-2: #e9f5eb;
+  --neutral-3: #d4ecd9;
+  --neutral-4: #b9dfc2;
+  --neutral-5: #97cda5;
+  --neutral-6: #74ba85;
+  --neutral-7: #4da264;
+  --neutral-8: #2d8a4a;
+  --neutral-9: #38a169;
+  --neutral-10: #2f855a;
+  --neutral-11: #276749;
+  --neutral-12: #1c4532;
+
+  /* Error Color Palette */
+  --error-1: #fffcfc;
+  --error-2: #fff7f7;
+  --error-3: #feebec;
+  --error-4: #ffdbdc;
+  --error-5: #ffcdce;
+  --error-6: #fdbdbe;
+  --error-7: #f4a9aa;
+  --error-8: #eb8e90;
+  --error-9: #e0434a;
+  --error-10: #dc3e42;
+  --error-11: #ce2c31;
+  --error-12: #641723;
+
+  /* Warning Color Palette */
+  --warning-1: #fdfdf9;
+  --warning-2: #fefce9;
+  --warning-3: #fffab8;
+  --warning-4: #fff394;
+  --warning-5: #ffe770;
+  --warning-6: #f3d768;
+  --warning-7: #e4c767;
+  --warning-8: #d5ae39;
+  --warning-9: #ffe629;
+  --warning-10: #ffdc00;
+  --warning-11: #9e6c00;
+  --warning-12: #473b1f;
+
+  /* Link Color Palette */
+  --link-1: #fafdfe;
+  --link-2: #f2fafb;
+  --link-3: #def7f9;
+  --link-4: #caf1f6;
+  --link-5: #b5e9f0;
+  --link-6: #9ddde7;
+  --link-7: #7dcedc;
+  --link-8: #3db9cf;
+  --link-9: #00a2c7;
+  --link-10: #079789;
+  --link-11: #107d98;
+  --link-12: #0d3c48;
+
+  /* Semantic Color Mapping */
+  --background: var(--neutral-1);
+  --foreground: var(--neutral-12);
+  --card: var(--neutral-1);
+  --card-foreground: var(--neutral-12);
+  --popover: var(--neutral-1);
+  --popover-foreground: var(--neutral-12);
+  --primary: var(--primary-9);
+  --primary-foreground: var(--neutral-1);
+  --secondary: var(--neutral-3);
+  --secondary-foreground: var(--neutral-11);
+  --muted: var(--neutral-3);
+  --muted-foreground: var(--neutral-9);
+  --accent: var(--primary-3);
+  --accent-foreground: var(--primary-11);
+  --destructive: var(--error-9);
+  --destructive-foreground: var(--neutral-1);
+  --border: var(--neutral-4);
+  --input: var(--neutral-4);
+  --ring: var(--primary-7);
+  --sidebar: var(--neutral-1);
+  --sidebar-foreground: var(--neutral-12);
+  --sidebar-primary: var(--primary-9);
+  --sidebar-primary-foreground: var(--neutral-1);
+  --sidebar-accent: var(--neutral-3);
+  --sidebar-accent-foreground: var(--neutral-11);
+  --sidebar-border: var(--neutral-4);
+  --sidebar-ring: var(--primary-7);
+}
+
+.dark {
+  /* Primary Color Palette - Dark */
+  --primary-1: #17120e;
+  --primary-2: #1e160f;
+  --primary-3: #331e0b;
+  --primary-4: #462100;
+  --primary-5: #562800;
+  --primary-6: #66350c;
+  --primary-7: #7e451d;
+  --primary-8: #a35829;
+  --primary-9: #f76b15;
+  --primary-10: #ff801f;
+  --primary-11: #ffa057;
+  --primary-12: #ffe0c2;
+
+  /* Neutral Color Palette - Dark */
+  --neutral-1: #101013;
+  --neutral-2: #17171b;
+  --neutral-3: #1f1f25;
+  --neutral-4: #26262d;
+  --neutral-5: #2d2d35;
+  --neutral-6: #36363f;
+  --neutral-7: #42424e;
+  --neutral-8: #595969;
+  --neutral-9: #686877;
+  --neutral-10: #757584;
+  --neutral-11: #afafba;
+  --neutral-12: #ededf0;
+
+  /* Error Color Palette - Dark */
+  --error-1: #191111;
+  --error-2: #201314;
+  --error-3: #381219;
+  --error-4: #500f1c;
+  --error-5: #611623;
+  --error-6: #72232d;
+  --error-7: #8c333a;
+  --error-8: #b54548;
+  --error-9: #e5484d;
+  --error-10: #ec5d5e;
+  --error-11: #ff9592;
+  --error-12: #ffd1d9;
+
+  /* Warning Color Palette - Dark */
+  --warning-1: #16120c;
+  --warning-2: #1d180f;
+  --warning-3: #302008;
+  --warning-4: #3f2700;
+  --warning-5: #4d3000;
+  --warning-6: #5c3d05;
+  --warning-7: #714f19;
+  --warning-8: #8f6424;
+  --warning-9: #ffc53d;
+  --warning-10: #ffd60a;
+  --warning-11: #ffca16;
+  --warning-12: #ffe7b3;
+
+  /* Link Color Palette - Dark */
+  --link-1: #0b161a;
+  --link-2: #101820;
+  --link-3: #082036;
+  --link-4: #003848;
+  --link-5: #004558;
+  --link-6: #045468;
+  --link-7: #12677e;
+  --link-8: #11809c;
+  --link-9: #00a2c7;
+  --link-10: #23afd0;
+  --link-11: #4ccce6;
+  --link-12: #b6ecf7;
+
+  --green-1: #0b161a;
+  --green-2: #121b17;
+  --green-3: #132d21;
+  --green-4: #113b29;
+  --green-5: #004558;
+  --green-6: #20573e;
+  --green-7: #28684a;
+  --green-8: #2f7c57;
+  --green-9: #30a46c;
+  --green-10: #23afd0;
+  --green-11: #3dd68c;
+  --green-12: #b1f1cb;
+
+  --purple-1: #0b161a;
+  --purple-2: #201320;
+  --purple-3: #351a35;
+  --purple-4: #451d47;
+  --purple-5: #004558;
+  --purple-6: #5e3061;
+  --purple-7: #734079;
+  --purple-8: #92549c;
+  --purple-9: #ab4aba;
+  --purple-10: #23afd0;
+  --purple-11: #e796f3;
+  --purple-12: #f4d4f4;
+
+  /* Semantic Color Mapping - Dark */
+  --background: var(--neutral-2);
+  --foreground: var(--neutral-12);
+  --card: var(--neutral-3);
+  --card-foreground: var(--neutral-12);
+  --popover: var(--neutral-2);
+  --popover-foreground: var(--neutral-12);
+  --primary: var(--primary-9);
+  --primary-foreground: var(--neutral-1);
+  --secondary: var(--neutral-3);
+  --secondary-foreground: var(--neutral-11);
+  --muted: var(--neutral-3);
+  --muted-foreground: var(--neutral-9);
+  --accent: var(--primary-3);
+  --accent-foreground: var(--primary-11);
+  --destructive: var(--error-9);
+  --destructive-foreground: var(--neutral-1);
+}
+
+@layer base {
+  * {
+    border-color: var(--neutral-4);
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+:root {
+  --font-sora: "Sora", sans-serif;
+  --font-be-vietnam-pro: "Be Vietnam Pro", sans-serif;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--neutral-1);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--neutral-4);
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--neutral-4);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+}
