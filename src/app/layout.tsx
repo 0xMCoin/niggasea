@@ -27,14 +27,14 @@ export const metadata: Metadata = {
   publisher: "NIGGASEA",
   robots: "index, follow",
   openGraph: {
-    title: "NIGGASEA - Boxes",
+    title: "NIGGASEA NFTS",
     description: "The next big thing in crypto!",
     type: "website",
     locale: "en_US",
   },
   twitter: {
     card: "summary_large_image",
-    title: "NIGGASEA - Boxes",
+    title: "NIGGASEA NFTS",
     description: "The next big thing in crypto!",
   },
 };
